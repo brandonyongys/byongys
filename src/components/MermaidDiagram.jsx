@@ -41,12 +41,13 @@ function loadMermaid() {
     mermaidPromise = import('mermaid')
       .then((mod) => {
         const mermaid = mod.default;
+        const themeVariables = readThemeVariables();
         mermaid.initialize({
           startOnLoad: false,
           securityLevel: 'strict',
           theme: 'base',
-          themeVariables: readThemeVariables(),
-          fontFamily: getComputedStyle(document.documentElement).getPropertyValue('--font-body').trim(),
+          themeVariables,
+          fontFamily: themeVariables.fontFamily,
           suppressErrorRendering: true,
         });
         console.debug('[mermaid] loaded', { ms: Math.round(performance.now() - start) });
@@ -87,6 +88,8 @@ export function MermaidDiagram({ source }) {
     loadMermaid()
       .then((mermaid) =>
         enqueue(async () => {
+          // Skip superseded renders (StrictMode double effect, fast navigation) before doing layout work.
+          if (cancelled) return;
           const start = performance.now();
           try {
             await document.fonts.ready;
