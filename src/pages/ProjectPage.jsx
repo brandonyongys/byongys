@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import ReactMarkdown from 'react-markdown';
 import { useMarkdownData } from '../hooks/useMarkdownData';
-import { REMARK_PLUGINS, REHYPE_PLUGINS } from '../config/markdownPlugins';
+import { REMARK_PLUGINS, REHYPE_PLUGINS, MARKDOWN_COMPONENTS } from '../config/markdownPlugins';
 import { formatDate } from '../utils/formatDate';
 import MissingPage from '../components/MissingPage';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -35,6 +35,7 @@ export default function ProjectPostPage() {
       <hr></hr>
       <div className="prose max-w-none mt-2">
         <ReactMarkdown
+          components={MARKDOWN_COMPONENTS}
           remarkPlugins={REMARK_PLUGINS}
           rehypePlugins={REHYPE_PLUGINS}
         >

@@ -1,6 +1,6 @@
 import ReactMarkdown from 'react-markdown';
 import { useMarkdownData } from '../hooks/useMarkdownData';
-import { REMARK_PLUGINS, REHYPE_PLUGINS } from '../config/markdownPlugins';
+import { REMARK_PLUGINS, REHYPE_PLUGINS, MARKDOWN_COMPONENTS } from '../config/markdownPlugins';
 import MissingPage from '../components/MissingPage';
 import { usePageMeta } from '../hooks/usePageMeta';
 import profilePic from '../assets/20260427_185402.jpg';
@@ -36,6 +36,7 @@ export default function About() {
           />
         </div>
         <ReactMarkdown
+          components={MARKDOWN_COMPONENTS}
           remarkPlugins={REMARK_PLUGINS}
           rehypePlugins={REHYPE_PLUGINS}
         >

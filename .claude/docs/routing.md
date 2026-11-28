@@ -10,10 +10,8 @@ All routes defined in `src/App.jsx`.
 | `/blog` | `Blog` |
 | `/posts/:slug` | `PostPage` |
 | `/projects` | `Projects` |
-| `/projects/:slug` | `MarkdownPage` |
+| `/projects/:slug` | `ProjectPage` |
 | `/search` | `SearchPage` |
-
-**Note:** `ProjectPage` file does not exist — project detail pages use `MarkdownPage` (`src/pages/MarkdownPage.jsx`).
 
 ## Adding a new page/route
 

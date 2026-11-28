@@ -14,4 +14,4 @@
 
 ## Shared plugin config (`src/config/markdownPlugins.js`)
 
-Exports `REMARK_PLUGINS` and `REHYPE_PLUGINS`. Import these instead of declaring plugins inline in any new markdown-rendering component.
+Exports `REMARK_PLUGINS`, `REHYPE_PLUGINS` and `MARKDOWN_COMPONENTS` (`{ pre: MarkdownPre }`, enables mermaid diagrams). Import these instead of declaring plugins inline; any new markdown-rendering `ReactMarkdown` must pass all three (`components={MARKDOWN_COMPONENTS}`).

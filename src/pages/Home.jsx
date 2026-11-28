@@ -1,6 +1,6 @@
 import ReactMarkdown from 'react-markdown';
 import LatestPostList from '../components/LatestPostList';
-import { REMARK_PLUGINS, REHYPE_PLUGINS } from '../config/markdownPlugins';
+import { REMARK_PLUGINS, REHYPE_PLUGINS, MARKDOWN_COMPONENTS } from '../config/markdownPlugins';
 import { useMarkdownData } from '../hooks/useMarkdownData';
 import MissingPage from '../components/MissingPage';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -26,6 +26,7 @@ export default function Home() {
         <div className="w-12 h-px bg-accent mb-6" />
         <article className="prose prose-stone max-w-none text-text-secondary font-body text-lg leading-relaxed">
           <ReactMarkdown
+            components={MARKDOWN_COMPONENTS}
             remarkPlugins={REMARK_PLUGINS}
             rehypePlugins={REHYPE_PLUGINS}
           >
