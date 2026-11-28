@@ -60,29 +60,26 @@ The products chatbot service retrieves product and pricing information through a
 ### Architecture Diagram
 
 ```mermaid
-
 flowchart TD
     U([Telegram User])
-
-    subgraph TG["Telegram"]
-        BOT[Telegram Bot API]
-    end
+    BOT[Telegram Bot API]
 
     subgraph CHAT["Telegram Chatbot - AWS Lambda"]
         WH[TelegramWebhook]
         HB[HandlerBot]
+        SM[SendMessage]
+        RL[(DynamoDB<br/>Rate Limit)]
         SS[SessionStateManager]
         SD[(DynamoDB<br/>Session State)]
-        RL[(DynamoDB<br/>Rate Limit)]
-        SM[SendMessage]
         LOG[SaveChatlogs]
         S3[(S3<br/>Chat Logs)]
 
         WH --> HB
+        HB --> SM
         HB --> RL
         HB --> SS
         SS <--> SD
-        HB --> SM
+        SS ~~~ RL
         HB --> LOG
         LOG --> S3
     end
@@ -99,25 +96,22 @@ flowchart TD
         SCR[Products Scraper]
 
         API --> DB
+        API ~~~ SCR
         SCR -->|Update product prices| API
     end
 
     BEDROCK{{Amazon Bedrock}}
+    SSM[(SSM Parameter Store)]
 
     U --> BOT
     BOT --> WH
-    HB -->|Classify intent| BEDROCK
-    HB -->|Product query| PD
-    PD <-->|Extract fields and generate response| BEDROCK
-    PQ -->|HTTPS API request| API
     SM --> BOT
-
-    SM --> U
-
-    SSM[(SSM Parameter Store)]
-    SSM -. Configuration .-> WH
-    SSM -. Configuration .-> PD
-
+    HB -->|Product query| PD
+    HB -->|Classify intent| BEDROCK
+    PD <-->|Extract and generate| BEDROCK
+    PQ -->|HTTPS API request| API
+    SSM -.->|Configuration| CHAT
+    SSM -.->|Configuration| PRODUCT
 ```
 
 ### Message Flow
