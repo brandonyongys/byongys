@@ -11,6 +11,7 @@ React + Vite personal portfolio and blog. Markdown-driven content, build-time se
 - **Fuse.js** for fuzzy search (runs against pre-built `searchIndex.json`)
 - **front-matter** for parsing markdown frontmatter
 - **js-yaml** for parsing `cv.yml`
+- **mermaid** (lazy-loaded via dynamic import) for diagrams in markdown
 
 ## Commands
 
@@ -51,18 +52,22 @@ Project frontmatter fields: same as posts plus `image`, `published_date`, `updat
 
 ## Key invariants
 
-- **Never use `dangerouslySetInnerHTML`** for markdown — use `react-markdown` with `rehype-sanitize` (XSS protection).
+- **Never use `dangerouslySetInnerHTML`** for markdown — use `react-markdown` with `rehype-sanitize` (XSS protection). One scoped exception: `MermaidDiagram` inserts mermaid-generated SVG via `ref.innerHTML`, with `securityLevel: 'strict'` set explicitly. Never change it to `'loose'`/`'antiscript'`. Markdown itself still goes through `react-markdown` + `rehype-sanitize`.
 - **`MarkdownProvider` must wrap the entire app** — it sits above `<Router>` in `App.jsx`. Don't move it inside a route.
 - **Search index is static** — regenerated at build time. Run `npm run generate-index` after adding/renaming posts.
 - **`getMarkDown` filters future dates** — posts with `date` > today are invisible. Intentional for scheduled publishing.
 - **`ErrorBoundary` wraps both the whole app and the routes** — two layers. Don't remove either.
-- **Project detail pages use `MarkdownPage`**, not `ProjectPage` — that file does not exist.
+- **Project detail pages use `ProjectPage`** (`src/pages/ProjectPage.jsx`).
+- **Every `ReactMarkdown` must pass** `REMARK_PLUGINS`, `REHYPE_PLUGINS`, and `components={MARKDOWN_COMPONENTS}`.
+- **Do not add `mermaid` to `manualChunks`** in `vite.config.js` — it must stay a dynamic-import chunk.
 
 ## Adding content
 
 **New blog post:** create `src/posts/YYYY/M/your-slug.md` with frontmatter. No code changes needed.
 
 **New project:** create `src/projects/your-slug.md` with frontmatter including `image`. No code changes needed.
+
+**Diagram:** add a fenced block with info string exactly `mermaid` (lowercase). The search index contains the raw diagram text (intended).
 
 **New page/route:** see `.claude/docs/routing.md`.
 
