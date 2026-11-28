@@ -1,4 +1,42 @@
 
+V2.3.0 / 2026-11-28
+===================
+
+  * Merge pull request #64 from brandonyongys/feature/2026/mermaid-diagrams
+  * perf: use dagre layout for mermaid to avoid loading elk (~1.5MB)
+  * fix: skip cancelled mermaid renders and reuse theme font variable
+  * Merge branch 'worktree-agent-a454be5b25b028e0b' into feature/2026/mermaid-diagrams
+  * Merge branch 'worktree-agent-a7723b011641dac58' into feature/2026/mermaid-diagrams
+  * Merge branch 'worktree-agent-ab86306135c7d1377' into feature/2026/mermaid-diagrams
+  * Merge branch 'worktree-agent-a6afd52a9bcd31455' into feature/2026/mermaid-diagrams
+  * docs: remove dead MarkdownPage, document mermaid diagrams, ignore .env
+  * feat: add MermaidDiagram renderer and shared markdown components map
+  * feat: add mermaid dependency
+  * feat: pass MARKDOWN_COMPONENTS to ReactMarkdown in pages
+  * Merge pull request #63 from brandonyongys/post/2026/omscs-fall-2026
+  * Drafted post on my first omscs term
+  * added omscs tag
+  * unpublish ai assistance
+  * Added omscs to cv
+  * Merge pull request #62 from brandonyongys/post/2026/multistage-docker-build
+  * Drafted post on multistage docker build
+  * Merge pull request #61 from brandonyongys/post/2026/enrolling-in-omscs
+  * Drafted post on enrolling in OMSCS
+  * Merge pull request #60 from brandonyongys/post/2026/products-resources-cost-reduction
+  * Drafted post on products resources cost reduction
+  * Merge pull request #59 from brandonyongys/post/2026/ai-assistant-independence
+  * Drafted post on ai assistant independence
+  * Merge pull request #58 from brandonyongys/post/2026/claude-love-hate-relationship
+  * Drafted post on claude love hate relationship
+  * update graphify
+  * Merge pull request #57 from brandonyongys/post/2026/market-expansion-ss
+  * Drafted post on expanding to sheng siong market
+  * Merge pull request #56 from brandonyongys/post/2026/patching-products-chatbot
+  * Drafted post on patching products chatbot
+  * Updated template
+  * Merge pull request #55 from brandonyongys/feature/2026/profile-picture
+  * updated cv
+
 V2.2.2 / 2026-05-23
 ===================
 
