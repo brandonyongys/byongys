@@ -5,7 +5,7 @@ description: "Unlimited AI usage let me ship fast and learn nothing. Here's why 
 
 date: 2026-07-11
 tags: [ai, career, reflection, engineering]
-published: true
+published: false
 ---
 
 My Claude Code usage has been fun the past few months. I was running it through an Amazon Bedrock API key tied to my company, and as I explored the limits of what it could do in my day-to-day work, I unknowingly began to abuse it. There was little to no oversight or guideline on usage, and it quietly racked up an average monthly cost of over a thousand dollars.

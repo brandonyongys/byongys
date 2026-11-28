@@ -4,7 +4,7 @@ title: "Why I'm Enrolling in OMSCS After Five Years of Putting It Off"
 description: "I put off going back to school for five years. Here's why closing my fundamentals gap finally meant enrolling in OMSCS."
 
 date: 2026-08-11
-tags: [career, growth, reflection, education]
+tags: [career, growth, reflection, education, omscs]
 published: true
 ---
 
