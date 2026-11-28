@@ -4,7 +4,7 @@ title: Improving my application performance
 # description: What have I done successfully and failed to do?
 
 date: 2025-01-15
-tags: [career, technical, programming]
+tags: [performance]
 published: true
 ---
 I have developed multiple applications for both patients facing and internal facing. Recently I have received feedback that one of my internal facing applications is taking a long time to process before returning a payload. As a result, the staff could not make a proper decision at the point of patient care. 

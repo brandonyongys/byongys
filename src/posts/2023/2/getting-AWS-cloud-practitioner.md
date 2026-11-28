@@ -4,7 +4,7 @@ title: Getting my AWS Cloud Practitioner certificate
 # description: 
 
 date: 2023-02-15
-tags: [career, AWS, technical, certificate]
+tags: [aws, certification, career]
 published: true
 ---
 

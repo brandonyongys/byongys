@@ -4,7 +4,7 @@ title: Recreating my own portfolio website - Part 2
 description: Lessons learned while building
 
 date: 2025-06-14
-tags: [technical, programming, project, development, portfolio]
+tags: [react, portfolio]
 published: true
 ---
 

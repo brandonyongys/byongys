@@ -4,7 +4,7 @@ title: From Templates to Something That Feels Like Me
 description: How rebuilding my portfolio in React helped me create a site with more personality, control, and performance.
 
 date: 2026-02-09
-tags: [portfolio, development]
+tags: [portfolio, react]
 published: true
 ---
 

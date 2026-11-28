@@ -4,7 +4,7 @@ title: Working with REST API
 description: It's a lot easier than expected!
 
 date: 2023-06-01
-tags: [technical, programming, career]
+tags: [api, career]
 published: true
 ---
 

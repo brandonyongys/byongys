@@ -4,7 +4,7 @@ title: From Serverless Framework to Terraform - My Journey Deploying a Telegram 
 # description: Automated and version controlled terraforming
 
 date: 2025-07-22
-tags: [AWS, programming, deployment, terraform]
+tags: [terraform, aws, chatbot, telegram]
 published: true
 ---
 

@@ -4,7 +4,7 @@ title: Finding Inspiration in Craft
 description: I did not find inspiration in a person, but in the discipline and dedication behind great films.
 
 date: 2026-02-20
-tags: [growth, reflection, inspiration, film]
+tags: [growth, reflection, inspiration]
 published: true
 ---
 

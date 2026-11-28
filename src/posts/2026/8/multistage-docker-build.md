@@ -4,7 +4,7 @@ title: "What Multi-Stage Builds Actually Buy You"
 description: "I knew multi-stage builds for years without knowing what they were for. Rewriting one Dockerfile cut our transfer size by 68%."
 
 date: 2026-08-24
-tags: [engineering, docker, infrastructure, kubernetes]
+tags: [docker, kubernetes, infrastructure]
 published: true
 ---
 

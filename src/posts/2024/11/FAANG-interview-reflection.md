@@ -4,7 +4,7 @@ title: Reflecting on a FAANG data science interview experience
 description: What I've come to realize..
 
 date: 2024-11-27
-tags: [career, growth]
+tags: [career, interview, growth, reflection]
 published: true
 ---
 

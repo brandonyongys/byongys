@@ -4,7 +4,7 @@ title: My first hands-on experience with LLMs
 description: And the price I paid for it..
 
 date: 2025-03-14
-tags: [career, growth, LLM, life]
+tags: [llm, growth, life]
 published: true
 ---
 

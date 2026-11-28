@@ -4,7 +4,7 @@ title: "AI Dev 26: Rethinking Where Engineers Fit"
 description: Attended AI Dev 26 in San Francisco and came away thinking differently about what software engineers should be developing in themselves.
 
 date: 2026-05-16
-tags: [career, ai, growth, conference]
+tags: [ai, career, conference]
 published: true
 ---
 

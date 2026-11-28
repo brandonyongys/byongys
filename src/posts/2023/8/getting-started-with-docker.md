@@ -4,7 +4,7 @@ title: Getting started with Docker
 description: How to build and use a Docker container for development and deployment?
 
 date: 2023-08-31
-tags: [Docker, development, deployment]
+tags: [docker, deployment]
 published: true
 ---
 

@@ -4,7 +4,7 @@ title: Structured Logging with Correlation IDs for Easier Troubleshooting
 # description: Automated and version controlled terraforming
 
 date: 2025-08-14
-tags: [deployment, logging]
+tags: [logging, deployment]
 published: true
 ---
 

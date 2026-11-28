@@ -4,7 +4,7 @@ title: "AskAuntieBot: A Second Supermarket, and the Problems That Followed"
 description: "Expanding to a second supermarket was straightforward. What it uncovered about the existing pipeline was not."
 
 date: 2026-06-19
-tags: [engineering, backend, chatbot, scraping, chatbot, AskAuntie]
+tags: [askauntie, chatbot, scraping, backend]
 published: true
 ---
 

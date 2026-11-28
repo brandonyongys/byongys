@@ -4,7 +4,7 @@ title: Singapore Hawker Centre Dashboard
 description: Want to know when your favourite hawker is closing?
 
 date: 2023-09-17
-tags: [technical, programming, project]
+tags: [dashboard]
 published: true
 ---
 

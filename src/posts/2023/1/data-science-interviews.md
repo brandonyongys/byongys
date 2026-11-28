@@ -4,7 +4,7 @@ title: Understanding my professional gaps
 # description: 
 
 date: 2023-01-31
-tags: [career, technical]
+tags: [career, interview, data-science]
 published: true
 ---
 

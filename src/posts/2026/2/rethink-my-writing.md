@@ -4,7 +4,7 @@ title: IELTS Made Me Rethink My Writing
 description: Preparing for IELTS showed me how LLMs help, and why I still want to own my writing skills.
 
 date: 2026-02-08
-tags: [growth, language]
+tags: [growth, writing]
 published: true
 ---
 

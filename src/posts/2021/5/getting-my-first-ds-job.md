@@ -4,7 +4,7 @@ title: Getting my first official data science job
 description: We are data rich but not information rich.
 
 date:   2021-05-21
-tags: [career, data science]
+tags: [career, data-science]
 published: true
 ---
 

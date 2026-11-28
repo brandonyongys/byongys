@@ -4,7 +4,7 @@ title: Getting certified as AWS Developer Associate
 description: Got my second AWS Associate Certificate in the year!
 
 date: 2024-12-21
-tags: [career, AWS, technical, certificate]
+tags: [aws, certification, career]
 published: true
 ---
 So yeah... I passed the AWS Developer Associate exam yesterday and got my second AWS Associate certificate. It all happened within a year, having passed the AWS Solutions Architect Associate exam back in Apr this year (see [post](./getting-aws-saa)). 

@@ -4,7 +4,7 @@ title: Running scheduled jobs with Docker and Kubernetes - Part 1
 description: Building a Docker image for your cronjob
 
 date: 2025-06-26
-tags: [technical, programming, Docker, Kubernetes]
+tags: [docker, kubernetes]
 published: true
 ---
 

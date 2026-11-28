@@ -4,7 +4,7 @@ title: Recreating my own portfolio website - Part 1
 description: Why I decided to build my own
 
 date: 2025-06-11
-tags: [technical, programming, project, development, portfolio]
+tags: [react, portfolio]
 published: true
 ---
 

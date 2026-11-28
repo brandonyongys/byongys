@@ -4,7 +4,7 @@ title: Securing my Telegram bot
 description: Preventing unauthorized requests
 
 date: 2025-02-07
-tags: [technical, programming, project, AWS, development, chatbot]
+tags: [chatbot, telegram, aws, security]
 published: true
 ---
 After setting up and connecting my Telegram bot to AWS, I realized that my API Gateway was exposed to potential threats. Anyone who discovers the API Gateway URL could send unauthorized requests, flood it with spam (DDoS), or attempt to exploit vulnerabilities in user inputs.

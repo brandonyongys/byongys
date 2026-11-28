@@ -4,7 +4,7 @@ title: Running scheduled jobs with Docker and Kubernetes - Part 2
 description: Deploying to Kubernetes
 
 date: 2025-07-03
-tags: [technical, programming, Docker, Kubernetes, AWS]
+tags: [docker, kubernetes, aws]
 published: true
 ---
 

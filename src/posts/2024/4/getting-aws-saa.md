@@ -4,7 +4,7 @@ title: I am now a certified AWS Solutions Architect Associate!
 description: It wasn't easy..
 
 date: 2024-04-19
-tags: [career, AWS, technical, certificate]
+tags: [aws, certification, career]
 published: true
 ---
 I finally passed the AWS Solutions Architect Associate after procrastinating for over a year! I am a bit late as I promised myself to get AWS SAA certificate by Dec 2023.
