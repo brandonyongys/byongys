@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Building a Simple Supermarket Price Scraper
+title: "AskAuntieBot: Building a Simple Supermarket Price Scraper"
 description: How I built a low-cost setup to track supermarket prices without running a full database.
 
 date: 2025-08-26

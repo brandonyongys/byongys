@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AskAuntie: How I Used Claude to Improve My Database"
+title: "AskAuntieBot: How I Used Claude to Improve My Database"
 description: "My database had grown to 9.6 million rows and most of them were duplicates. I used Claude to review the existing design, rethink the schema, and plan a migration without taking the chatbot offline."
 tags: [engineering, claude, postgresql, database, chatbot]
 date: 2026-11-21
@@ -25,6 +25,8 @@ The review uncovered several problems beyond the growing table size.
 
 Rather than fixing these problems individually, I decided to redesign the database.
 
+<hr>
+
 ## Redesigning the database
 
 The biggest change was moving away from recording every scrape as a new price history record.
@@ -45,6 +47,8 @@ This also gave me more flexibility to store additional product attributes using 
 I also removed the separate latest-price table and replaced it with a database view. This meant I no longer needed triggers to keep two tables in sync.
 
 On the ingestion side, I changed the implementation to use batch SQL operations instead of performing multiple queries for every item. This reduced the ingestion process to three main SQL statements per batch, with database-level conflict handling and advisory locks to prevent concurrent batches from interfering with each other.
+
+<hr>
 
 ## Performance improvements
 
@@ -67,6 +71,8 @@ Not everything improved, though. Latest-price lookups became slightly slower, in
 
 These measurements were taken against a restored database, not my actual RDS instance, so I still need to monitor performance in production.
 
+<hr>
+
 ## Migrating without downtime
 
 Changing the database schema was one thing. Migrating the existing data without breaking the chatbot was another.
@@ -88,6 +94,8 @@ In production, I deployed the new API with the feature flags disabled, ran the b
 Only after the verification checks passed did I remove the old write path and eventually drop the legacy tables.
 
 There were a few issues along the way, including timestamp differences between the scraper and database, a deployment with missing dependencies, and some false failures in my migration verification scripts. These were fixed before completing the migration.
+
+<hr>
 
 ## What I learned
 
