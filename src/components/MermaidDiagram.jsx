@@ -44,6 +44,8 @@ function loadMermaid() {
         const themeVariables = readThemeVariables();
         mermaid.initialize({
           startOnLoad: false,
+          // Mermaid 12 defaults to the elk layout (~1.5MB); dagre is ~47KB. A diagram can still opt in to elk via frontmatter config.
+          layout: 'dagre',
           securityLevel: 'strict',
           theme: 'base',
           themeVariables,
