@@ -4,7 +4,7 @@ title: "AskAuntieBot: Shipping the First Products Chatbot"
 description: "How I turned a scraping pipeline into a queryable Telegram chatbot and the issues I found immediately."
 
 date: 2026-05-22
-tags: [engineering, backend, chatbot, telegram, products]
+tags: [engineering, backend, chatbot, telegram, products, chatbot, AskAuntie]
 published: true
 ---
 

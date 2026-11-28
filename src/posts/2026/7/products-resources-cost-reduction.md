@@ -4,7 +4,7 @@ title: "AskAuntieBot: Cutting AWS Costs by 42%"
 description: "Reviewing AskAuntieBot's AWS costs after going to production - where the money went, and two changes that dropped the monthly bill by over $700."
 
 date: 2026-07-12
-tags: [aws, cost-optimization, eks, rds, infrastructure]
+tags: [aws, cost-optimization, eks, rds, infrastructure, chatbot, AskAuntie]
 published: true
 ---
 

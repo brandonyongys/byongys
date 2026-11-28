@@ -2,7 +2,7 @@
 layout: post
 title: "AskAuntieBot: How I Used Claude to Improve My Database"
 description: "My database had grown to 9.6 million rows and most of them were duplicates. I used Claude to review the existing design, rethink the schema, and plan a migration without taking the chatbot offline."
-tags: [engineering, claude, postgresql, database, chatbot]
+tags: [engineering, claude, postgresql, database, chatbot, AskAuntie]
 date: 2026-11-21
 published: true
 ---
