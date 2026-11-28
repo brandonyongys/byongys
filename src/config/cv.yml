@@ -1,15 +1,15 @@
 name: Brandon Yong
 email: byongys@gmail.com 
-title: Senior Backend Engineer
+title: Backend Engineer
 summary: |
-  Backend software engineer with 5+ years of experience building production systems on AWS and Kubernetes, mainly in healthcare. Experienced in Python backend development, cloud infrastructure, chatbot platforms, and AI-enabled systems serving large user populations. Background in machine learning research, with published work in PLOS One and Quantitative Finance. Currently focused on backend engineering, cloud architecture, Terraform, and applied AI systems. AWS Certified Solutions Architect, Developer Associate, and HashiCorp Terraform Associate.
+  Backend software engineer with 3+ years of experience building production systems on AWS and Kubernetes, mainly in healthcare. Experienced in Python backend development, cloud infrastructure, chatbot platforms, and AI-enabled systems serving large user populations. Background in machine learning research, with published work in PLOS One and Quantitative Finance. Currently focused on backend engineering, cloud architecture, Terraform, and applied AI systems. AWS Certified Solutions Architect, Developer Associate, and HashiCorp Terraform Associate.
 
 
 sections:
 - title: Work Experience
   contents:
-    - title: Software Engineer (Backend)
-      institution: National University Health System, Singapore
+    - title: Backend Engineer (Manager)
+      institution: National University Health System (Public healthcare cluster), Singapore
       year: Apr 2023 - Present
       description:
         - Built and maintain a healthcare chatbot platform (Python, Django, Kubernetes) serving 40-50k patients daily across chronic disease management programmes
@@ -19,8 +19,8 @@ sections:
         - Reduced Athena chatlog query time from 3 minutes to 30 seconds by partitioning data and setting up AWS Glue Crawler
         - Implemented Kafka consumer and Kubernetes cronjobs for event-driven and scheduled health metric calculation
 
-    - title: Machine Learning Engineer
-      institution: Singapore General Hospital, Singapore
+    - title: Machine Learning Engineer (Senior Data Analyst)
+      institution: Singapore General Hospital Singapore
       year: Nov 2020 - Mar 2023
       description:
         - Developed an ICU admission prediction model (logistic regression, tree-based methods) on a cohort of 10k patients with 100+ engineered features, achieving 0.7 recall
@@ -28,14 +28,14 @@ sections:
         - Acting technical lead for 2 junior analysts and 2 interns following team merger
         - Provided ML scoping consultation to clinicians across departments
 
-    - title: ML Research Engineer
+    - title: ML Research Engineer (Project Officer)
       institution: Nanyang Technological University, Singapore
       year: Nov 2018 - Nov 2020
       description:
         - Developed a stock market return simulation framework using Hidden Markov Model and Wasserstein GAN, trained on S&P data on a supercomputer; published in Quantitative Finance.
         - Developed a RNA flexibility prediction framework using topological data analysis and ML, outperforming state-of-the-art by 10%+; published in PLOS One.
 
-    - title: Operations Analyst
+    - title: Operations Analyst (Executive)
       institution: DB Schenker, Singapore
       year: Oct 2016 - Oct 2018
       description:
@@ -91,6 +91,10 @@ sections:
 
 - title: Education
   contents:
+    - title: Master of Science in Computer Science
+      institution: Georgia Institute of Technology, United States
+      year: 2029 (expected)
+
     - title: Master of Science (Statistics)
       institution: National University of Singapore (NUS), Singapore
       year: 2021
