@@ -4,7 +4,7 @@ import { useMarkdownData } from '../hooks/useMarkdownData';
 import { formatDate } from '../utils/formatDate';
 import MissingPage from '../components/MissingPage';
 import LoadingSpinner from '../components/LoadingSpinner';
-import { REMARK_PLUGINS, REHYPE_PLUGINS } from '../config/markdownPlugins';
+import { REMARK_PLUGINS, REHYPE_PLUGINS, MARKDOWN_COMPONENTS } from '../config/markdownPlugins';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function PostPage() {
@@ -36,6 +36,7 @@ export default function PostPage() {
       <hr></hr>
       <div className="prose max-w-none mt-2">
         <ReactMarkdown
+          components={MARKDOWN_COMPONENTS}
           remarkPlugins={REMARK_PLUGINS}
           rehypePlugins={REHYPE_PLUGINS}
         >
