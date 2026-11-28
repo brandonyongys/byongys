@@ -2,7 +2,7 @@
 layout: post
 title: "AskAuntieBot: Cutting My AWS Bill From $26 a Day to Under $5"
 description: "My scraping pipeline handles about 770 URLs a day, but my AWS bill was costing $26 a day. I used Claude to identify the biggest sources of unnecessary spending and reduce the monthly bill to under $150."
-tags: [engineering, aws, cost, infrastructure, chatbot]
+tags: [askauntie, aws, cost, infrastructure]
 date: 2026-10-31
 published: true
 ---

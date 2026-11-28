@@ -4,7 +4,7 @@ title: How I tried to sync my personal and work to-do lists...
 description: ...and what I learned 
 
 date: 2025-01-26
-tags: [life, career, development]
+tags: [productivity, life]
 published: true
 ---
 Over the years, I've tried countless ways to manage my personal and work to-do lists. From the old-school pen and paper method to experimenting with apps like Evernote, Todoist, and even WhatsApp, I've been on a mission to find the perfect system.

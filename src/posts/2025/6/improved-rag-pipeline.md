@@ -4,7 +4,7 @@ title: Improving my RAG pipeline
 description: What went wrong and how I fixed it
 
 date: 2025-06-23
-tags: [development, LLM, telegram, chatbot, RAG, project, AWS]
+tags: [rag, llm, chatbot, aws]
 published: true
 ---
 

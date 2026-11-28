@@ -4,7 +4,7 @@ title: Recreating my own portfolio website - Part 3
 description: What's next and final reflections
 
 date: 2025-06-19
-tags: [technical, programming, project, development, portfolio]
+tags: [react, portfolio]
 published: true
 ---
 

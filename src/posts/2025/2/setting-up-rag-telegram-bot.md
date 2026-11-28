@@ -4,7 +4,7 @@ title: Connecting my Telegram bot to an RAG Pipeline on AWS
 description: Just the initial setup
 
 date: 2025-02-13
-tags: [technical, programming, project, AWS, development, chatbot, LLM]
+tags: [chatbot, telegram, rag, llm, aws]
 published: true
 ---
 Lately, it feels like "RAG" is everywhere. It's not a new concept, but it keeps popping up. At its core, Retrieval-Augmented Generation (RAG) is pretty straightforward:

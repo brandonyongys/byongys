@@ -4,7 +4,7 @@ title: Working with a dev machine
 description: Follow up on saving my machine life..
 
 date: 2025-12-14
-tags: [development, AWS, technical]
+tags: [aws, dev-environment]
 published: true
 ---
 

@@ -4,7 +4,7 @@ title: Rethinking how I learn
 description: A year end reflection on challenge, learning, and writing with intention.
 
 date: 2025-12-25
-tags: [life, growth, reflection]
+tags: [growth, reflection]
 published: true
 ---
 

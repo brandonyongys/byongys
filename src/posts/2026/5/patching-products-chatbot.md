@@ -4,7 +4,7 @@ title: "AskAuntieBot: Patching Issues, Discovering More"
 description: "A first round of fixes for AskAuntieBot: what changed, what's still broken, and what only appeared after the patches."
 
 date: 2026-05-24
-tags: [engineering, backend, chatbot, products, postgresql, debugging]
+tags: [askauntie, chatbot, postgresql, debugging]
 published: true
 ---
 

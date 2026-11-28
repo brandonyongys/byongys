@@ -4,7 +4,7 @@ title: Building a multi-turn chatbot
 description: Lessons from my first project
 
 date: 2025-07-08
-tags: [chatbot, AWS, programming]
+tags: [chatbot, aws]
 published: true
 ---
 

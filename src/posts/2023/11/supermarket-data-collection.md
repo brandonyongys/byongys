@@ -4,7 +4,7 @@ title: Dealing with the rising living cost
 description: An effort to collect product details from the major supermarket chains
 
 date: 2023-11-30
-tags: [AWS, python, database]
+tags: [aws, python, database]
 published: true
 ---
 ## The idea

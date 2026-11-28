@@ -4,7 +4,7 @@ title: "OMSCS Fall 2026: My First Term"
 description: "Reflecting on my first Georgia Tech OMSCS term, taking CS6250 Computer Networks and a data structures seminar while working full-time as a backend engineer."
 
 date: 2026-11-28
-tags: [career, growth, reflection, education, omscs]
+tags: [omscs, education, career, reflection]
 published: true
 ---
 

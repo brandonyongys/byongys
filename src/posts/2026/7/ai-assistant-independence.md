@@ -4,7 +4,7 @@ title: "Unlimited AI Access Made Me More Productive, Worse at My Job"
 description: "Unlimited AI usage let me ship fast and learn nothing. Here's why I gave it up for my own subscription and real constraints."
 
 date: 2026-07-11
-tags: [ai, career, reflection, engineering]
+tags: [ai, career, reflection]
 published: false
 ---
 

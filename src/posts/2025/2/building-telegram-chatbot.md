@@ -4,7 +4,7 @@ title: Building a telegram chatbot with AWS Lambda
 description: What a fun challenge!
 
 date: 2025-02-01
-tags: [technical, programming, project, AWS, development, chatbot]
+tags: [chatbot, telegram, aws]
 published: true
 ---
 One of my exciting [plans for 2025](./2025-goals) is to develop a simple Supermarket chatbot, and after reflecting on my current knowledge, I initially thought of using WhatsApp for its implementation since I have prior experience with it at work. However, I quickly realized that using WhatsApp might not be the most efficient option, as it would involve additional third-party software and could become quite costly.

@@ -4,7 +4,7 @@ title: Lessons from scaling a naive RAG pipeline..
 description: ...I'm sure there are more to come
 
 date: 2025-06-01
-tags: [development, LLM, technical, programming, project, AWS]
+tags: [rag, llm, aws]
 published: true
 ---
 

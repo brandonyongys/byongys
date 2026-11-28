@@ -4,7 +4,7 @@ title: "Claude and Me: A Complicated Relationship"
 description: "Several months of using Claude every day has been useful, uncomfortable, and harder to evaluate than I expected."
 
 date: 2026-06-28
-tags: [ai, engineering, career, reflection]
+tags: [ai, career, reflection]
 published: true
 ---
 

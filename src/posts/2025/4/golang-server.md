@@ -4,7 +4,7 @@ title: Building a secure Go server for my AWS Lambda microservices
 description: An opportunity to learn a new language!
 
 date: 2025-04-01
-tags: [AWS, programming, development]
+tags: [aws, golang, backend]
 published: true
 ---
 

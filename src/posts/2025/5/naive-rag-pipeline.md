@@ -4,7 +4,7 @@ title: Implementing an RAG pipeline...
 description: ...how simple yet naive
 
 date: 2025-05-13
-tags: [development, LLM, technical, programming, project, AWS]
+tags: [rag, llm, aws]
 published: true
 ---
 

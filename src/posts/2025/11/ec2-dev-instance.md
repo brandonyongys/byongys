@@ -4,7 +4,7 @@ title: Saving my machine life..
 description: ...by doing development work on another machine
 
 date: 2025-11-19
-tags: [development, AWS, technical]
+tags: [aws, dev-environment]
 published: true
 ---
 

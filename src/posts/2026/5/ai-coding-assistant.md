@@ -4,7 +4,7 @@ title: Vibe Coding, But With Intent
 description: Two months of building with Claude Code changed how I think about what engineers actually do. Here's what that looked like.
 
 date: 2026-05-17
-tags: [career, ai, engineering, agents]
+tags: [ai, career, agents]
 published: true
 ---
 

@@ -4,7 +4,7 @@ title: A Reality Check from a Technical Interview
 description: An honest look at where I stand, what I did well, and what I need to fix.
 
 date: 2025-12-30
-tags: [career, growth, interview]
+tags: [career, interview, growth]
 published: true
 ---
 

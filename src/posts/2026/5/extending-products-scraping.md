@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Extending a Pipeline I Didn't Write"
+title: "AskAuntieBot: Extending a Pipeline I Didn't Write"
 description: "What it looks like to extend an existing scraping pipeline using Claude Code — and why preparation still matters more than the agent."
 
 date: 2026-05-19
-tags: [ai, engineering, agents, backend]
+tags: [askauntie, scraping, ai, backend]
 published: true
 ---
 

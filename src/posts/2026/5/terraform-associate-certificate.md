@@ -4,7 +4,7 @@ title: Getting certified as HashiCorp Terraform Associate
 description: Passed the Terraform Associate exam on my first try and now looking to put it to real use at work.
 
 date: 2026-05-04
-tags: [career, technical, certificate, terraform]
+tags: [terraform, certification, career]
 published: true
 ---
 

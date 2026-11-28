@@ -4,7 +4,7 @@ title: Comparison is the thief of joy
 description: What if I'm not satisfied?
 
 date: 2025-03-22
-tags: [career, life, growth]
+tags: [life, growth, career]
 published: true
 ---
 

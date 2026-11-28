@@ -4,7 +4,7 @@ title: Querying Parquet Files on AWS Lambda with DuckDB
 description: How I used DuckDB on AWS Lambda to query structured data from S3 without running a full database.
 
 date: 2025-08-31
-tags: [scrapping, database, AWS]
+tags: [aws, database, scraping]
 published: true
 ---
 
