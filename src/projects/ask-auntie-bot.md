@@ -183,6 +183,7 @@ The current tech stack used:
 | 12 Jul 2026 | Reduced infrastructure and pipeline costs | [Read more](../posts/products-resources-cost-reduction) |
 | 31 Oct 2026 | Further reduced infrastructure and pipeline costs | [Read more](../posts/reduce-aws-bill-2026) |
 | 21 Nov 2026 | Improved database performance | [Read more](../posts/improve-products-db-2026) | 
+| 21 Dec 2026 | Expanded product coverage to Guardian, Cold Storage and RedMan | [Read more](../posts/expand-to-gd-cs-rm)
 
 <hr>
 
